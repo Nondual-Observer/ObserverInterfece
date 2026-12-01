@@ -24,6 +24,7 @@ This repository hosts the web edition of the research article investigating the 
 
 ### Project Archive & Author
 
+* **Typeset Monographs (Hexagon):** [Part I — `hexagon:2612.00140v1`](https://hexagonmath.org/abs/2612.00140v1) ([PDF](https://hexagonmath.org/pdf/2612.00140v1)) · [Part II — `hexagon:2612.00141v1`](https://hexagonmath.org/abs/2612.00141v1) ([PDF](https://hexagonmath.org/pdf/2612.00141v1))
 * **Project Archive (GitHub):** [github.com/Nondual-Observer/DOTheory](https://github.com/Nondual-Observer/DOTheory) (Russian edition: [README_RU.md](https://github.com/Nondual-Observer/DOTheory/blob/main/README_RU.md))
 * **Zenodo Archive (DOI):** [10.5281/zenodo.24092289](https://doi.org/10.5281/zenodo.24092289) (Concept DOI: [10.5281/zenodo.23481643](https://doi.org/10.5281/zenodo.23481643))
 * **Support:** [Support the Research](https://github.com/Nondual-Observer/DOTheory#support) (на русском: [Поддержать исследование](https://github.com/Nondual-Observer/DOTheory/blob/main/README_RU.md#поддержка))
