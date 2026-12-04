@@ -10,7 +10,7 @@ lang: ru
 
 <div class="lang-switch">
   <span>🌐 <strong>Язык:</strong> Русский &bull; <a href="synesthesia.html">«Комбинаторная синестезия»</a> &bull; <a href="gray-wall.html">«Серая стена»</a></span>
-  <a href="../" class="lang-btn">🇬🇧 Read in English (EN)</a>
+  <a href="../" class="lang-btn">Read in English (EN)</a>
 </div>
 
 # Интерфейс наблюдателя: как математически формализовать акт различения

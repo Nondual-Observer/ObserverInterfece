@@ -10,7 +10,7 @@ lang: en
 
 <div class="lang-switch">
   <span>🌐 <strong>Language:</strong> English &bull; <a href="synesthesia.html">"Combinatorial Synesthesia"</a> &bull; <a href="gray-wall.html">"The Gray Wall"</a></span>
-  <a href="ru/" class="lang-btn">🇷🇺 Читать на русском (RU)</a>
+  <a href="ru/" class="lang-btn">Читать на русском (RU)</a>
 </div>
 
 # The Interface of Observation: A Structural and Mathematical Model of Distinction

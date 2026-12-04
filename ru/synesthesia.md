@@ -11,7 +11,7 @@ permalink: /ru/synesthesia.html
 
 <div class="lang-switch">
   <span>🌐 <strong>Язык:</strong> Русский &bull; <a href="./">«Интерфейс наблюдателя»</a> &bull; <a href="gray-wall.html">«Серая стена»</a></span>
-  <a href="../synesthesia.html" class="lang-btn">🇬🇧 Read in English (EN)</a>
+  <a href="../synesthesia.html" class="lang-btn">Read in English (EN)</a>
 </div>
 
 # Комбинаторная синестезия: аккорды и цвета как арифметика делителей на икосаэдре

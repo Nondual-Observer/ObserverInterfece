@@ -11,7 +11,7 @@ permalink: /ru/gray-wall.html
 
 <div class="lang-switch">
   <span>🌐 <strong>Язык:</strong> Русский &bull; <a href="./">«Интерфейс наблюдателя»</a> &bull; <a href="synesthesia.html">«Комбинаторная синестезия»</a></span>
-  <a href="../gray-wall.html" class="lang-btn">🇬🇧 Read in English (EN)</a>
+  <a href="../gray-wall.html" class="lang-btn">Read in English (EN)</a>
 </div>
 
 # Серая стена сингулярности

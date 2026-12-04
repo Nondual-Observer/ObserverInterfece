@@ -11,7 +11,7 @@ permalink: /gray-wall.html
 
 <div class="lang-switch">
   <span>🌐 <strong>Language:</strong> English &bull; <a href="./">"The Observer Interface"</a> &bull; <a href="synesthesia.html">"Combinatorial Synesthesia"</a></span>
-  <a href="ru/gray-wall.html" class="lang-btn">🇷🇺 Читать на русском (RU)</a>
+  <a href="ru/gray-wall.html" class="lang-btn">Читать на русском (RU)</a>
 </div>
 
 # The Gray Wall of Singularity
